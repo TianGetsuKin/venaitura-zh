@@ -1,30 +1,49 @@
 # Venaitura · 简体中文试玩补丁 r119
 
-这版可以用中文读剧情、接任务、看职业说明和打怪。补上了世界地图的宝箱和支线对白，也核对了装备属性、技能范围和异常状态。
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/venaitura-zh/releases/download/r119/Venaitura_zh_Build9815327_r119.zip)**　[Steam Windows 版](https://store.steampowered.com/app/1664240/) · Build 9815327 · 汉化 r119
 
-请下载下表里的 ZIP。适用 Steam Windows 版，安装前请在游戏的「属性 → 更新」里核对 Build ID。
+剧情、职业、任务、道具和战斗说明已译。补了世界地图宝箱与支线对白，核对了技能范围、装备属性和异常状态。
 
-| 游戏 | Steam Build | 中文补丁 |
-| --- | --- | --- |
-| [Venaitura](https://store.steampowered.com/app/1664240/) | 9815327 | [下载 ZIP](https://github.com/TianGetsuKin/venaitura-zh/releases/download/r119/Venaitura_zh_Build9815327_r119.zip) |
+官方公告没有标明对应的游戏版本号，请以 Steam Build 为准。
 
-### 怎么安装
+## 怎么安装
 
-1. 先退出游戏。右键 Steam 库里的游戏，选「管理 → 浏览本地文件」。
-2. 解压下载的 ZIP。按里面的「先读我.txt」备份将被覆盖的文件，备份放在游戏文件夹外。
-3. 将「覆盖到游戏目录」**里面的内容**复制到游戏根目录，合并文件夹并覆盖同名文件。
-4. 从 Steam 正常启动，直接显示中文。请先备份存档，试用时另存一格。
+请下载上面的 ZIP，跳过 Source code。备份请放在游戏目录外。
 
-### 试玩前请看
+1. 退出游戏，备份存档。在 Steam 库右键游戏，点「属性 → 更新」核对 Build ID。
+2. 选「管理 → 浏览本地文件」，打开能看到 `RPG_RT.exe` 和 `RPG_RT.ldb` 的目录。建议先复制整个游戏文件夹，保留原程序和地图。
+3. 解压 ZIP，将「覆盖到游戏目录」**里面的内容**复制到这里，合并文件夹并替换同名文件。
+4. 直接启动，在新游戏的职业选择页可以看到中文介绍。
 
-安装会替换 RPG_RT.exe、RPG_RT.ldb、217 张地图的数据和 15 张说明图。主程序负责中文显示，请整套安装。部分引擎提示、图片文字和状态简称可能仍是英文。如果发现文字超出窗口、对话与选项接不上，请告诉我地点和当时的任务。
+## 常见问题
 
-这是玩家制作的免费补丁，翻译和校对有 AI 参与。已核对归档内容并在隔离副本里试过安装和还原。本次没有在 Windows 或 Steam Deck 上实机通关，长句换行、菜单显示和实际触发还需要大家帮忙看看。
+**为什么有中文图片，文字却不对？**  
+确认 `RPG_RT.exe`、`RPG_RT.ldb` 和地图文件均已替换。这个版本依靠配套程序显示中文。
 
-遇到错译、卡关或显示不全，欢迎[在这里反馈](https://github.com/TianGetsuKin/venaitura-zh/issues)。带上游戏名、版本和出问题的画面，能更快找到原句。
+**能接着玩旧存档吗？**  
+补丁不替换存档。本次没有测试旧档，建议先备份，读档后另存一格。
 
-### 想换回原版
+**装过旧补丁，或游戏更新了怎么办？**  
+游戏版本没变，先还原旧补丁再装。游戏已更新，请用 Steam 验证游戏文件完整性。Build 不同请等适配，别把旧备份盖回去。
 
-退出游戏，按「先读我.txt」移除本次新增的文件，放回备份。若游戏已经更新，清理新增文件后用 Steam 验证完整性，保留新版文件。升级补丁前也请先还原。
+**怎么还原？**  
+退出游戏。放回原版程序、数据库、地图和图片。还原时保留现在的存档。
 
-[文件校验值](https://github.com/TianGetsuKin/venaitura-zh/releases/download/r119/SHA256SUMS.txt)
+**有错译或文字显示不全？**  
+欢迎[在这里反馈](https://github.com/TianGetsuKin/venaitura-zh/issues)。请附上游戏版本、出问题的地点或菜单，最好带一张截图。
+
+## 实测和已知问题
+
+- 进入新游戏，查看吟游诗人介绍、属性和命名界面。
+
+命名键盘的 Sym、OK! 等按钮保留英文，少量图片和状态缩写也沿用原文。
+
+2026 年 12 月 21 日在 Windows 上完成以上抽测。尚未通关，也未测试 Steam Deck。
+
+### 相关官方公告
+
+[June 28, 2022 Patch](https://store.steampowered.com/news/app/1664240/view/3319730991332516873)（2022-06-28）
+
+官方补丁公告没有标版本号，日期早于本次测试的游戏文件。请按 Build 选包。
+
+免费同人汉化，翻译与校对有 AI 参与。字体许可随包附上。　[文件校验值](https://github.com/TianGetsuKin/venaitura-zh/releases/download/r119/SHA256SUMS.txt)
